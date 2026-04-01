@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse premium Nigerian and African products - cashew, cocoa, sesame, solid minerals and more from verified suppliers.">
+  <title>Products - African Broker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">
+        <h1>🌍 African Broker</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="#products" class="active">Products</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="supplier-register.html">Become Supplier</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="menu-toggle">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Premium African Products</h1>
+      <p>Access verified suppliers and quality commodities</p>
+    </div>
+  </section>
+
+  <!-- Filters & Products -->
+  <section id="products" class="products-section">
+    <div class="container">
+      <div class="products-wrapper">
+        <!-- Sidebar Filters -->
+        <aside class="filters">
+          <h3>Filter Products</h3>
+          
+          <div class="filter-group">
+            <label>Category</label>
+            <div class="filter-options">
+              <label><input type="radio" name="category" value="all" checked> All Categories</label>
+              <label><input type="radio" name="category" value="agriculture"> Agriculture</label>
+              <label><input type="radio" name="category" value="minerals"> Solid Minerals</label>
+              <label><input type="radio" name="category" value="crafts"> Arts & Crafts</label>
+              <label><input type="radio" name="category" value="textiles"> Textiles</label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label>Price Range (USD)</label>
+            <input type="range" min="0" max="10000" value="10000" class="price-range">
+            <p>Up to $<span class="price-display">10000</span></p>
+          </div>
+
+          <div class="filter-group">
+            <label>Quantity Available</label>
+            <div class="filter-options">
+              <label><input type="checkbox" class="quantity-filter" value="small"> Small (< 100 tons)</label>
+              <label><input type="checkbox" class="quantity-filter" value="medium"> Medium (100-500 tons)</label>
+              <label><input type="checkbox" class="quantity-filter" value="large"> Large (> 500 tons)</label>
+            </div>
+          </div>
+
+          <button class="btn btn-secondary" style="width: 100%; margin-top: 20px;">Reset Filters</button>
+        </aside>
+
+        <!-- Products Grid -->
+        <div class="products-main">
+          <div class="products-header">
+            <h2>Available Products</h2>
+            <div class="sort-options">
+              <select id="sort-select">
+                <option value="newest">Newest First</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="products-grid" class="products-grid">
+            <!-- Products loaded via JavaScript -->
+            <div class="loading">Loading products...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sample Products (will be replaced by API data) -->
+  <section style="display: none;">
+    <div class="container">
+      <h2>Sample Products Catalog</h2>
+      <div class="products-showcase">
+        <div class="product-card">
+          <h3>Nigerian Cashew Nuts</h3>
+          <p><strong>Quantity:</strong> 500 tons</p>
+          <p><strong>Price:</strong> $2,500 per ton</p>
+          <p><strong>Supplier:</strong> Delta Agro Export</p>
+          <p><strong>Certifications:</strong> ISO 9001, FSSC 22000</p>
+        </div>
+        <div class="product-card">
+          <h3>Premium Cocoa Beans</h3>
+          <p><strong>Quantity:</strong> 250 tons</p>
+          <p><strong>Price:</strong> $3,200 per ton</p>
+          <p><strong>Supplier:</strong> Ondo Cocoa Producers</p>
+          <p><strong>Certifications:</strong> ISO 9001, FDA Approved</p>
+        </div>
+        <div class="product-card">
+          <h3>Sesame Seeds (White)</h3>
+          <p><strong>Quantity:</strong> 100 tons</p>
+          <p><strong>Price:</strong> $1,800 per ton</p>
+          <p><strong>Supplier:</strong> Northern Seeds Ltd</p>
+          <p><strong>Certifications:</strong> ISO 9001, ECOWAS</p>
+        </div>
+        <div class="product-card">
+          <h3>Iron Ore (Hematite)</h3>
+          <p><strong>Quantity:</strong> 1,000 tons</p>
+          <p><strong>Price:</strong> $850 per ton</p>
+          <p><strong>Supplier:</strong> Plateau Mining Corp</p>
+          <p><strong>Certifications:</strong> ISO 9001, Mining License</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+      <h2>Interested in a Product?</h2>
+      <p>Send an inquiry directly to the supplier</p>
+      <a href="contact.html" class="btn btn-primary">Send Inquiry</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>African Broker</h3>
+          <p>Your trusted partner in African commodity trade.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 African Broker. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+</body>
+</html>

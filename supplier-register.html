@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register as a supplier on African Broker - Connect with international buyers and grow your business.">
+  <title>Become a Supplier - African Broker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">
+        <h1>🌍 African Broker</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="#register" class="active">Become Supplier</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="menu-toggle">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Become a Supplier</h1>
+      <p>Expand your business to global markets with African Broker</p>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="benefits">
+    <div class="container">
+      <h2>Why Become a Supplier?</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <h3>🌍 Global Reach</h3>
+          <p>Access buyers from 50+ countries without international marketing costs</p>
+        </div>
+        <div class="benefit-card">
+          <h3>💰 Increase Revenue</h3>
+          <p>Grow sales by 200-300% through our verified buyer network</p>
+        </div>
+        <div class="benefit-card">
+          <h3>🔒 Secure Transactions</h3>
+          <p>Encrypted communications and protected payment arrangements</p>
+        </div>
+        <div class="benefit-card">
+          <h3>📊 Business Tools</h3>
+          <p>Manage listings, track inquiries, and monitor sales all in one place</p>
+        </div>
+        <div class="benefit-card">
+          <h3>🎓 Free Support</h3>
+          <p>Export guidance, documentation help, and compliance assistance</p>
+        </div>
+        <div class="benefit-card">
+          <h3>💎 Brand Building</h3>
+          <p>Showcase your products to verified international buyers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration Form -->
+  <section id="register" class="registration">
+    <div class="container">
+      <div class="form-wrapper">
+        <h2>Supplier Registration</h2>
+        <p>Complete this form and our team will review your application within 48 hours.</p>
+
+        <form id="supplier-form" class="registration-form">
+          <div class="form-section">
+            <h3>Company Information</h3>
+            
+            <div class="form-group">
+              <label for="company_name">Company Name *</label>
+              <input type="text" id="company_name" name="company_name" required placeholder="Your company legal name">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact_person">Contact Person *</label>
+                <input type="text" id="contact_person" name="contact_person" required placeholder="Full name">
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="business@company.com">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+234 901 234 5678">
+              </div>
+              <div class="form-group">
+                <label for="country">Country *</label>
+                <input type="text" id="country" name="country" required placeholder="Nigeria" value="Nigeria">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="state">State/Province *</label>
+                <input type="text" id="state" name="state" required placeholder="e.g., Lagos">
+              </div>
+              <div class="form-group">
+                <label for="city">City *</label>
+                <input type="text" id="city" name="city" required placeholder="e.g., Lagos">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="address">Street Address *</label>
+              <input type="text" id="address" name="address" required placeholder="Your office address">
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3>Products & Capabilities</h3>
+            
+            <div class="form-group">
+              <label for="products">Products You Supply *</label>
+              <textarea id="products" name="products" required placeholder="E.g., Cashew nuts, cocoa beans, sesame seeds, iron ore" rows="4"></textarea>
+              <small>List all products your company supplies</small>
+            </div>
+
+            <div class="form-group">
+              <label>Product Categories (Select all that apply)</label>
+              <div class="checkbox-group">
+                <label><input type="checkbox" name="categories" value="agriculture"> Agriculture & Food</label>
+                <label><input type="checkbox" name="categories" value="minerals"> Solid Minerals</label>
+                <label><input type="checkbox" name="categories" value="textiles"> Textiles</label>
+                <label><input type="checkbox" name="categories" value="crafts"> Arts & Crafts</label>
+                <label><input type="checkbox" name="categories" value="chemicals"> Chemicals & Oils</label>
+                <label><input type="checkbox" name="categories" value="equipment"> Industrial Equipment</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3>Compliance & Certifications</h3>
+            
+            <div class="form-group">
+              <label>Do you have certifications? (Select all that apply)</label>
+              <div class="checkbox-group">
+                <label><input type="checkbox" name="certifications" value="iso9001"> ISO 9001 (Quality)</label>
+                <label><input type="checkbox" name="certifications" value="fssc22000"> FSSC 22000 (Food Safety)</label>
+                <label><input type="checkbox" name="certifications" value="fda"> FDA Approved</label>
+                <label><input type="checkbox" name="certifications" value="ecowas"> ECOWAS Registered</label>
+                <label><input type="checkbox" name="certifications" value="other"> Other (Please specify below)</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Other Certifications</label>
+              <input type="text" name="other_certs" placeholder="Please specify">
+            </div>
+
+            <div class="form-group">
+              <label for="kyc_document">Upload Business Registration Document *</label>
+              <input type="file" id="kyc_document" name="kyc_document" accept=".pdf,.jpg,.jpeg,.png" required>
+              <small>Accepted: PDF, JPG, PNG (Max 10MB) - Company registration, tax ID, or business license</small>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3>Terms & Agreement</h3>
+            
+            <div class="form-group">
+              <label>
+                <input type="checkbox" name="terms" required>
+                I agree to African Broker's <a href="terms.html" target="_blank">Terms & Conditions</a> and <a href="privacy.html" target="_blank">Privacy Policy</a> *
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label>
+                <input type="checkbox" name="kyc_consent" required>
+                I consent to KYC (Know Your Customer) verification process *
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label>
+                <input type="checkbox" name="newsletter">
+                Send me updates about platform features and trading opportunities
+              </label>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Submit Registration</button>
+            <button type="reset" class="btn btn-secondary">Clear Form</button>
+          </div>
+        </form>
+
+        <div id="success-message" style="display: none;" class="success-message">
+          <h3>✓ Registration Submitted Successfully!</h3>
+          <p>Thank you for registering with African Broker. Our team will review your application and contact you within 48 hours.</p>
+          <p>In the meantime, you can:</p>
+          <ul>
+            <li>Prepare your product listings</li>
+            <li>Gather certification documents</li>
+            <li>Set up your company profile information</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process">
+    <div class="container">
+      <h2>Registration Process</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Submit Form</h3>
+          <p>Complete and submit your supplier registration form</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>KYC Review</h3>
+          <p>Our compliance team verifies your documents (24-48 hours)</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Approval</h3>
+          <p>Get notified via email once approved</p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h3>Start Trading</h3>
+          <p>Add your products and connect with international buyers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-items">
+        <div class="faq-item">
+          <h4>What documents do I need to register?</h4>
+          <p>You need proof of business registration (certificate of incorporation, tax ID, or business license) and a valid government-issued ID for the authorized signatory.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How long does KYC verification take?</h4>
+          <p>Most applications are reviewed within 24-48 hours. Complex cases may take up to 5 business days.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What are your commission rates?</h4>
+          <p>We charge 2-3% commission on successfully completed transactions. Premium suppliers with verified track records may qualify for lower rates.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Can I list multiple products?</h4>
+          <p>Yes! You can list unlimited products. Each listing includes detailed specifications, pricing, and quantities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>African Broker</h3>
+          <p>Your trusted partner in African commodity trade.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 African Broker. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

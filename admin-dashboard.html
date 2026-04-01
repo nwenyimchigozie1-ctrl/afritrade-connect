@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - African Broker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-dashboard">
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="admin-sidebar">
+      <div class="sidebar-header">
+        <h2>🌍 African Broker</h2>
+        <p>Admin Panel</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#dashboard" class="nav-item active" data-section="dashboard">📊 Dashboard</a>
+        <a href="#suppliers" class="nav-item" data-section="suppliers">🏢 Suppliers</a>
+        <a href="#products" class="nav-item" data-section="products">📦 Products</a>
+        <a href="#inquiries" class="nav-item" data-section="inquiries">💬 Inquiries</a>
+        <a href="#buyers" class="nav-item" data-section="buyers">👥 Buyers</a>
+        <a href="#settings" class="nav-item" data-section="settings">⚙️ Settings</a>
+        <a href="#" class="nav-item logout" onclick="logout()">🚪 Logout</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="admin-main">
+      <!-- Header -->
+      <header class="admin-header">
+        <h1>Admin Dashboard</h1>
+        <div class="header-actions">
+          <input type="text" placeholder="Search..." class="search-box">
+          <button class="btn btn-secondary">🔔 Notifications</button>
+          <div class="user-profile">
+            <span id="current-user">Admin</span>
+            <button onclick="logout()" class="logout-btn">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dashboard Section -->
+      <section id="dashboard" class="section active">
+        <h2>Dashboard Overview</h2>
+        
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" id="stat-suppliers">0</div>
+            <div class="stat-label">Total Suppliers</div>
+            <div class="stat-trend">↑ +12 this month</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="stat-buyers">0</div>
+            <div class="stat-label">Total Buyers</div>
+            <div class="stat-trend">↑ +45 this month</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="stat-products">0</div>
+            <div class="stat-label">Active Products</div>
+            <div class="stat-trend">↑ +89 listings</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="stat-inquiries">0</div>
+            <div class="stat-label">Pending Inquiries</div>
+            <div class="stat-trend">⚠️ Action needed</div>
+          </div>
+        </div>
+
+        <div class="dashboard-charts">
+          <div class="chart-card">
+            <h3>Recent Activity</h3>
+            <div class="chart-placeholder">
+              <p>Transaction volume chart</p>
+            </div>
+          </div>
+          <div class="chart-card">
+            <h3>Top Products</h3>
+            <div class="chart-placeholder">
+              <p>Most viewed products</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Suppliers Section -->
+      <section id="suppliers" class="section">
+        <h2>Manage Suppliers</h2>
+        
+        <div class="section-toolbar">
+          <input type="text" placeholder="Search suppliers..." class="search-input">
+          <select class="filter-select">
+            <option value="">All Status</option>
+            <option value="pending">Pending</option>
+            <option value="approved">Approved</option>
+            <option value="rejected">Rejected</option>
+          </select>
+        </div>
+
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Company Name</th>
+              <th>Contact</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>KYC Status</th>
+              <th>Joined</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="suppliers-list">
+            <tr>
+              <td colspan="7" style="text-align: center; padding: 20px;">Loading suppliers...</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Products Section -->
+      <section id="products" class="section">
+        <h2>Product Listings</h2>
+        
+        <div class="section-toolbar">
+          <input type="text" placeholder="Search products..." class="search-input">
+          <select class="filter-select">
+            <option value="">All Categories</option>
+            <option value="agriculture">Agriculture</option>
+            <option value="minerals">Minerals</option>
+            <option value="textiles">Textiles</option>
+          </select>
+          <button class="btn btn-primary">+ Add Product</button>
+        </div>
+
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Product Name</th>
+              <th>Supplier</th>
+              <th>Category</th>
+              <th>Quantity</th>
+              <th>Price</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="products-list">
+            <tr>
+              <td colspan="7" style="text-align: center; padding: 20px;">Loading products...</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Inquiries Section -->
+      <section id="inquiries" class="section">
+        <h2>Buyer Inquiries</h2>
+        
+        <div class="section-toolbar">
+          <input type="text" placeholder="Search inquiries..." class="search-input">
+          <select class="filter-select">
+            <option value="">All Status</option>
+            <option value="new">New</option>
+            <option value="responded">Responded</option>
+            <option value="resolved">Resolved</option>
+          </select>
+        </div>
+
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Buyer Company</th>
+              <th>Product Interest</th>
+              <th>Email</th>
+              <th>Message</th>
+              <th>Status</th>
+              <th>Date</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="inquiries-list">
+            <tr>
+              <td colspan="7" style="text-align: center; padding: 20px;">Loading inquiries...</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Buyers Section -->
+      <section id="buyers" class="section">
+        <h2>Registered Buyers</h2>
+        
+        <div class="section-toolbar">
+          <input type="text" placeholder="Search buyers..." class="search-input">
+        </div>
+
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Company Name</th>
+              <th>Contact Person</th>
+              <th>Email</th>
+              <th>Country</th>
+              <th>Joined</th>
+              <th>Inquiries</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="buyers-list">
+            <tr>
+              <td colspan="7" style="text-align: center; padding: 20px;">Loading buyers...</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Settings Section -->
+      <section id="settings" class="section">
+        <h2>Platform Settings</h2>
+        
+        <div class="settings-form">
+          <div class="setting-group">
+            <h3>Commission Rates</h3>
+            <div class="form-group">
+              <label>Standard Commission (%)</label>
+              <input type="number" value="3" min="0" max="100">
+            </div>
+            <div class="form-group">
+              <label>Premium Commission (%)</label>
+              <input type="number" value="2" min="0" max="100">
+            </div>
+            <div class="form-group">
+              <label>VIP Commission (%)</label>
+              <input type="number" value="1" min="0" max="100">
+            </div>
+          </div>
+
+          <div class="setting-group">
+            <h3>Email Settings</h3>
+            <div class="form-group">
+              <label>Support Email</label>
+              <input type="email" value="info@africanbroker.com">
+            </div>
+            <div class="form-group">
+              <label>WhatsApp Number</label>
+              <input type="text" value="+234 901 234 5678">
+            </div>
+          </div>
+
+          <div class="setting-group">
+            <h3>KYC Settings</h3>
+            <div class="form-group">
+              <label>KYC Verification Timeout (days)</label>
+              <input type="number" value="7" min="1" max="30">
+            </div>
+            <div class="form-group">
+              <label>
+                <input type="checkbox" checked> Require certifications
+              </label>
+            </div>
+          </div>
+
+          <button class="btn btn-primary">Save Settings</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Modal for viewing details -->
+  <div id="modal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <button class="close-modal" onclick="closeModal()">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="admin-dashboard.js"></script>
+</body>
+</html>
